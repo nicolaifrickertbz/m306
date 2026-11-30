@@ -6,7 +6,7 @@
 - [Skript V3.1.5 (Seiten 32-44)](../docs) 
 **"Projektführung"** (entlang dem Theoriedokument)
   - Die Rolle des Projektleiters
-  - Teambildung _**( --> Offline-Erfahrung )**_
+  - Teambildung
   - Menschenbild/Sitzungstypen _**( --> Tabu-Spiel )**_
   - Sitzungsgestaltung [Guide-fuer-bessere-Meetings.pdf](Guide-fuer-bessere-Meetings.pdf)
   - Pareto-Prinzip (80/20-Regel)
