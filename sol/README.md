@@ -15,3 +15,4 @@ und ob es eine Abgabe gibt.
 | [02](02.md) | Projektplanung |
 | [03](03.md) | Projektorganisation |
 | [04](04.md) | Projektführung |
+| [05](05.md) | Projektkontrolle und Vorgehensmodelle |
