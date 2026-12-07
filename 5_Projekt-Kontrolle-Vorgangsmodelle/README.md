@@ -2,9 +2,6 @@
 
 > 🤖 **Copilot-Agents:** [M306 T05a Projektkontrolle](https://m365.cloud.microsoft/chat/?titleId=T_fd3cb66a-d84a-d019-836a-aa87a5c7498d&source=embedded-builder) · [M306 T05b Vorgehensmodelle](https://m365.cloud.microsoft/chat/?titleId=T_7c7f0ad9-8992-9d36-7b00-533a93facf2e&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
-- [Projektkontrolle_Praeinstruktion](./M306_5_Projektkontrolle_Praeinstruktion.txt)
-
-
 ## Theorie
 - [Skript V3.1.5 (Seiten 45-52)](../docs) 
 - Theorie/Skript [Projektkontrolle (alternativ)](./M306_5_Projektkontrolle.pdf)
@@ -16,6 +13,7 @@
 - [What is SCRUM (scrum.org)](https://www.scrum.org/resources/what-is-scrum)
 - (7:51 min, E) [Introduction to SCRUM in 7 Minutes](https://www.youtube.com/watch?v=9TycLR0TqFA)
 
-## Aufgabe
-- **Einzelarbeit**: [Ausarbeitung/Vergleich von Vorgehensmodellen (in Selbstinstruktion)](./M306_5_Vorgehensmodelle_AusarbeitungSelbstinstruktion.pdf)
+## Auftrag
+Der Auftrag zu diesem Kapitel (Vergleich von Vorgehensmodellen) steht im Lernpfad:
+**[Tag 5 · Projektkontrolle und Vorgehensmodelle](../sol/05.md)**
 
