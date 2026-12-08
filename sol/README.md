@@ -16,4 +16,4 @@ und ob es eine Abgabe gibt.
 | [03](03.md) | Projektorganisation |
 | [04](04.md) | Projektführung |
 | [05](05.md) | Projektkontrolle und Vorgehensmodelle |
-| [07](07.md) | Qualitätssicherung: Projekt «Alter berechnen» |
+| [07](07.md) | Softwareprojekt mit Qualitätssicherung: «Alter berechnen» |

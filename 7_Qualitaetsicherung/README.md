@@ -17,6 +17,6 @@
 
 ## Auftrag
 Ablauf, Fixpunkte, Abgabe und Bewertung stehen im Lernpfad:
-**[Tag 7 · Qualitätssicherung: Projekt «Alter berechnen»](../sol/07.md)**
+**[Tag 7 · Softwareprojekt mit Qualitätssicherung: «Alter berechnen»](../sol/07.md)**
 
 Aufgabe und Bewertungsraster: [Prüfungs-/Übungs-Projekt «Alter berechnen» (PDF)](./M306_7_Qualitaetssicherung_Aufgabe_Alterberechnen.pdf)
