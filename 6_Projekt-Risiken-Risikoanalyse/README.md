@@ -2,7 +2,6 @@
 
 > 🤖 **Copilot-Agent:** [M306 T06 Risikoanalyse](https://copilot.cloud.microsoft/chat/?titleId=T_8d09f236-22f8-7769-916e-e9a490bff85d&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
-- [Projektkontrolle-risiken_Praeinstruktion](./M306_6a_Projektkontrolle-risiken_Praeinstruktion.txt)
 
 <br>
 ![PM-Ben_017_Projektrisiken.jpg](PM-Ben_017_Projektrisiken.jpg)
@@ -35,5 +34,6 @@
 	- A6: [Risikomanagement Software 'Opture'](https://www.opture.com/risikomanagement-software.html)
 
 
-## Aufgabe
-- U1: [Übung "Logic"](../uebungen/M306_6g_ProjektkontrolleUndAblauf_Uebung_Logic.pdf)
+## Auftrag
+Der Auftrag zu diesem Kapitel (Übung «Logic») steht im Lernpfad:
+**[Tag 6 · Projektrisiken und Risikoanalyse](../sol/06.md)**
