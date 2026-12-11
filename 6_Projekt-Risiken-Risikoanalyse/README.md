@@ -19,7 +19,6 @@
 - 6:20 min [Risiken im Projekt managen 1](./M306_6f_Teil1_6.20min_Risiken-im-Projekt-managen.mp4) mp4 
 - 5:07 min [Risiken im Projekt managen 2](./M306_6f_Teil2_5.07min_Risiken-im-Projekt-managen.mp4) mp4
 - 5:47 min [Risiken im Projekt managen 3](./M306_6f_Teil3_5.47min_Risiken-im-Projekt-managen.mp4) mp4
-- 4:11 min [Ich hasse Verluste](https://fintool.ch/videos/5d542a04fefe66725d329b8b/unterschiedliche-verhaltensweisen-d?token=9cdda1996405aebf16a100ba00d57d45) [YT](https://www.youtube.com/watch?v=-MUlLja07Yc)
 
 ## Praxis & Artikel
 - [Projektkontrolle/-Ablauf Praxisfragen](./M306_6b_ProjektkontrolleUndAblauf_Praxisfragen.pdf)
