@@ -2,7 +2,6 @@
 
 > 🤖 **Copilot-Agent:** [M306 T06 Risikoanalyse](https://copilot.cloud.microsoft/chat/?titleId=T_8d09f236-22f8-7769-916e-e9a490bff85d&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
-- [Projektkontrolle-risiken_Praeinstruktion](./M306_6a_Projektkontrolle-risiken_Praeinstruktion.txt)
 
 <br>
 ![PM-Ben_017_Projektrisiken.jpg](PM-Ben_017_Projektrisiken.jpg)
@@ -20,7 +19,6 @@
 - 6:20 min [Risiken im Projekt managen 1](./M306_6f_Teil1_6.20min_Risiken-im-Projekt-managen.mp4) mp4 
 - 5:07 min [Risiken im Projekt managen 2](./M306_6f_Teil2_5.07min_Risiken-im-Projekt-managen.mp4) mp4
 - 5:47 min [Risiken im Projekt managen 3](./M306_6f_Teil3_5.47min_Risiken-im-Projekt-managen.mp4) mp4
-- 4:11 min [Ich hasse Verluste](https://fintool.ch/videos/5d542a04fefe66725d329b8b/unterschiedliche-verhaltensweisen-d?token=9cdda1996405aebf16a100ba00d57d45) [YT](https://www.youtube.com/watch?v=-MUlLja07Yc)
 
 ## Praxis & Artikel
 - [Projektkontrolle/-Ablauf Praxisfragen](./M306_6b_ProjektkontrolleUndAblauf_Praxisfragen.pdf)
@@ -35,5 +33,6 @@
 	- A6: [Risikomanagement Software 'Opture'](https://www.opture.com/risikomanagement-software.html)
 
 
-## Aufgabe
-- U1: [Übung "Logic"](../uebungen/M306_6g_ProjektkontrolleUndAblauf_Uebung_Logic.pdf)
+## Auftrag
+Der Auftrag zu diesem Kapitel (Übung «Logic») steht im Lernpfad:
+**[Tag 6 · Projektrisiken und Risikoanalyse](../sol/06.md)**
